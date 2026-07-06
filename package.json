@@ -1,0 +1,14 @@
+{
+  "name": "sensor-status-dashboard",
+  "version": "1.0.0",
+  "description": "Sensor status monitoring dashboard with sqlite3 backend",
+  "main": "server.js",
+  "scripts": {
+    "init-db": "node init-db.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "sqlite3": "^5.1.7"
+  }
+}
